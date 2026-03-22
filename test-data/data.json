@@ -1,0 +1,13 @@
+{
+  "validCredentials": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidCredentials": {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "expectedError": "Sorry, this user has been locked out"
+  },
+  "todos": ["Buy groceries", "Read a book", "Go for a run"],
+  "postIds": [1, 2, 5]
+}
